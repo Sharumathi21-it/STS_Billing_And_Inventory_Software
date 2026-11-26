@@ -1,0 +1,28 @@
+
+# Python environment
+venv/
+.venv/
+
+# Environment secrets
+.env
+.env.*
+
+# Keep example configuration
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Database
+instance/
+*.db
+*.sqlite
+*.sqlite3
+
+# VS Code
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
